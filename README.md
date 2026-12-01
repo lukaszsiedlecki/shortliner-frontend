@@ -73,7 +73,7 @@ Keycloak; the browser only ever holds a session cookie). To test them, run the g
 alongside `npm run dev`:
 
 ```bash
-# in ~/IdeaProjects/shortliner-gateway, with FRONTEND_URL=http://localhost:3000
+# in ~/repo/shortliner-gateway, with FRONTEND_URL=http://localhost:3000
 ./gradlew bootRun
 ```
 
